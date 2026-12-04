@@ -1,0 +1,119 @@
+%-------------------------
+% ATS-Verified Single-Column LaTeX Resume Template
+% Source: https://github.com/Tivrin/ats-resume-and-negotiation-templates
+% Compiles cleanly with pdflatex, xelatex, or Overleaf (0 custom fonts required)
+%-------------------------
+
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\input{glyphtounicode}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+
+\urlstyle{same}
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+\pdfgentounicode=1
+
+\newcommand{\resumeItem}[1]{\item\small{#1 \vspace{-2pt}}}
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+\begin{document}
+
+%---------- HEADING ----------
+\begin{center}
+  \textbf{\Huge \scshape Marcus Chen} \\ \vspace{2pt}
+  \small Senior Embedded \& Mechatronics Systems Engineer \\ \vspace{2pt}
+  \small Austin, TX | marcus.chen@example.com | github.com/marcuschen-hw | linkedin.com/in/marcuschen-eng
+\end{center}
+
+%----------- SUMMARY -----------
+\section{Summary}
+\small{Embedded and Mechatronics Systems Engineer with 6+ years taking autonomous robotics, industrial IoT, and power-electronics hardware from architecture through EVT/DVT/PVT and 150K-unit mass production. Track record cutting BOM cost by 22\%, passing FCC/CE/UL certification on first pass, and improving field reliability to 99.6\% uptime.}
+
+%----------- EXPERIENCE -----------
+\section{Experience}
+\resumeSubHeadingListStart
+\resumeSubheading
+  {Senior Embedded \& Hardware Systems Engineer}{Jan 2023 -- Present}
+  {Kinetix Autonomous Robotics}{Austin, TX}
+  \resumeItemListStart
+    \resumeItem{Led schematic capture, 8-layer high-speed PCB layout (Altium Designer), and STM32/RTOS firmware architecture for next-generation warehouse AMR motor controller.}
+    \resumeItem{Reduced per-unit electronics BOM cost by 22\% (\$41/unit; \$1.9M annualized savings) via component consolidation and DFM/DFA redesign with Tier-1 contract manufacturers.}
+    \resumeItem{Engineered deterministic CAN-FD and EtherCAT safety telemetry loop (1 kHz control rate), cutting fault-detection latency from 18ms to 1.4ms.}
+    \resumeItem{Directed EMC/EMI pre-compliance testing and thermal finite-element analysis (ANSYS), achieving FCC Part 15 Class A and CE certification on the first lab submission.}
+  \resumeItemListEnd
+
+\resumeSubheading
+  {Electrical \& Firmware Engineer}{Jul 2020 -- Dec 2022}
+  {Solstice Energy Devices}{Munich, Germany}
+  \resumeItemListStart
+    \resumeItem{Developed low-power BLE and LTE-M firmware in Embedded C/C++ for smart grid sensors, extending battery lifetime from 18 months to 4.5 years.}
+    \resumeItem{Built automated Python hardware-in-the-loop (HIL) factory test fixtures, raising end-of-line production throughput by 37\% and cutting field RMA rates from 3.4\% to 0.4\%.}
+    \resumeItem{Executed FMEA, root-cause 8D investigations, and supplier PPAP sign-offs across 120K+ shipped units.}
+  \resumeItemListEnd
+\resumeSubHeadingListEnd
+
+%----------- EDUCATION -----------
+\section{Education}
+\resumeSubHeadingListStart
+\resumeSubheading
+  {University of Michigan}{2016 -- 2020}
+  {B.S.E. in Electrical Engineering (Magna Cum Laude)}{Ann Arbor, MI}
+\resumeSubHeadingListEnd
+
+%----------- SKILLS -----------
+\section{Skills}
+\begin{itemize}[leftmargin=0.15in, label={}]
+  \small{\item{
+  \textbf{Hardware \& EDA}{: Altium Designer, KiCad, High-Speed PCB Layout, Power Electronics, Analog/Mixed-Signal, EMC/EMI, SolidWorks, ANSYS Thermal} \\
+  \textbf{Embedded \& Control}{: Embedded C, C++20, FreeRTOS, Zephyr RTOS, STM32, ARM Cortex-M, CAN-FD, SPI, I2C, UART, EtherCAT, PID/FOC Motor Control} \\
+  \textbf{Verification \& Manufacturing}{: Oscilloscopes, Logic Analyzers, HIL Test Automation (Python), EVT/DVT/PVT, DFM/DFA, FMEA, Six Sigma, UL/CE/FCC Compliance} \\
+  }}
+\end{itemize}
+
+%----------- PATENTS & CERTIFICATIONS -----------
+\section{Patents \& Certifications}
+  \resumeItemListStart
+    \resumeItem{Co-inventor, US Patent Pending: Fault-Tolerant Dual-Bus Power Distribution Architecture for Autonomous Mobile Robots.}
+    \resumeItem{IPC Certified Interconnect Designer (CID).}
+  \resumeItemListEnd
+
+\end{document}

@@ -1,0 +1,133 @@
+%-------------------------
+% ATS-Verified Single-Column LaTeX Resume Template
+% Source: https://github.com/Tivrin/ats-resume-and-negotiation-templates
+% Compiles cleanly with pdflatex, xelatex, or Overleaf (0 custom fonts required)
+%-------------------------
+
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\input{glyphtounicode}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+
+\urlstyle{same}
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+\pdfgentounicode=1
+
+\newcommand{\resumeItem}[1]{\item\small{#1 \vspace{-2pt}}}
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+\begin{document}
+
+%---------- HEADING ----------
+\begin{center}
+  \textbf{\Huge \scshape Priya Nair, CFA, CPA} \\ \vspace{2pt}
+  \small Senior Financial Planning, Audit \& Corporate Finance Manager \\ \vspace{2pt}
+  \small London, UK (Global Mobility: UK/EU/UAE) | priya.nair@example.com | linkedin.com/in/priyanair-finance
+\end{center}
+
+%----------- SUMMARY -----------
+\section{Summary}
+\small{Chartered \& Certified Finance Manager (CFA, CPA) with 7+ years leading global FP\&A, IFRS/US GAAP financial reporting, SOX 404 internal controls, and M\&A financial due diligence across \$900M+ multi-entity operations. Track record of compressing month-end close by 5 days, identifying \$4.8M in working-capital improvements, and delivering board-ready models.}
+
+%----------- EXPERIENCE -----------
+\section{Experience}
+\resumeSubHeadingListStart
+\resumeSubheading
+  {Senior Manager, Global FP\&A \& Commercial Finance}{Mar 2023 -- Present}
+  {Vanguard Logistics Holdings}{London, UK}
+  \resumeItemListStart
+    \resumeItem{Owned annual operating plan (\$480M revenue, 14 legal entities across Europe, North America, and UAE) and monthly rolling 18-month cash-flow forecast for the CFO and Board.}
+    \resumeItem{Built automated driver-based margin model in Excel, Power BI, and SQL, uncovering \$4.8M in underpriced freight lanes and improving EBITDA margin by 190 bps.}
+    \resumeItem{Directed financial due diligence and 3-statement integration modeling for a \$65M bolt-on acquisition, completing synergy validation 2 weeks ahead of deal close.}
+    \resumeItem{Partnered with Treasury to restructure FX hedging policy across EUR, GBP, USD, and AED exposures, cutting quarterly FX variance by 38\%.}
+  \resumeItemListEnd
+
+\resumeSubheading
+  {Assistant Manager, Assurance \& Advisory}{Aug 2020 -- Feb 2023}
+  {Kestrel Global Assurance LLP}{Dubai, UAE}
+  \resumeItemListStart
+    \resumeItem{Led statutory audits and IFRS 15/16/9 technical accounting reviews for 9 listed and private-equity-backed technology, energy, and consumer clients (\$120M--\$1.2B revenue).}
+    \resumeItem{Executed SOX 404 ITGC and business-process control testing across SAP S/4HANA and Oracle NetSuite, remediating 14 significant control gaps prior to IPO readiness sign-off.}
+    \resumeItem{Managed and coached engagement teams of 6--10 associates, delivering 100\% of statutory filings ahead of regulatory deadlines.}
+  \resumeItemListEnd
+
+\resumeSubheading
+  {Financial Analyst, Corporate Reporting}{Jul 2018 -- Jul 2020}
+  {Aurelia Capital Group}{Singapore}
+  \resumeItemListStart
+    \resumeItem{Automated multi-entity consolidation schedules using Power Query and Python, shortening monthly close cycle from 11 business days to 6 business days.}
+    \resumeItem{Prepared quarterly investor decks, covenant compliance certificates, and DCF/comparable-company valuation benchmarks for \$220M credit facility.}
+  \resumeItemListEnd
+\resumeSubHeadingListEnd
+
+%----------- EDUCATION -----------
+\section{Education}
+\resumeSubHeadingListStart
+\resumeSubheading
+  {CFA Institute}{2022}
+  {Chartered Financial Analyst (CFA) Charterholder}{Global}
+\resumeSubheading
+  {AICPA / State Board of Accountancy}{2020}
+  {Certified Public Accountant (CPA)}{USA}
+\resumeSubheading
+  {University of Manchester}{2015 -- 2018}
+  {B.Sc. (Hons) in Accounting and Finance}{Manchester, UK}
+\resumeSubHeadingListEnd
+
+%----------- SKILLS -----------
+\section{Skills}
+\begin{itemize}[leftmargin=0.15in, label={}]
+  \small{\item{
+  \textbf{Financial Modeling \& Strategy}{: 3-Statement Modeling, DCF, LBO, M\&A Due Diligence, Rolling Forecasts, Unit Economics, Pricing Analysis} \\
+  \textbf{Accounting \& Controls}{: IFRS, US GAAP, SOX 404, Statutory Audit, Internal Controls, Revenue Recognition (IFRS 15 / ASC 606), Consolidation} \\
+  \textbf{Systems \& Analytics}{: SAP S/4HANA, Oracle NetSuite, Workday Adaptive Planning, Anaplan, Excel (Power Query/VBA), SQL, Power BI, Tableau} \\
+  }}
+\end{itemize}
+
+%----------- KEY DEALS & COMPLIANCE HIGHLIGHTS -----------
+\section{Key Deals \& Compliance Highlights}
+  \resumeItemListStart
+    \resumeItem{Led financial readiness workstream for \$65M cross-border logistics acquisition with zero post-close purchase-price adjustment disputes.}
+    \resumeItem{Authored IFRS 16 lease accounting transition memo covering 140+ international facility leases across 9 jurisdictions.}
+  \resumeItemListEnd
+
+\end{document}

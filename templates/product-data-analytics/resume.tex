@@ -1,0 +1,126 @@
+%-------------------------
+% ATS-Verified Single-Column LaTeX Resume Template
+% Source: https://github.com/Tivrin/ats-resume-and-negotiation-templates
+% Compiles cleanly with pdflatex, xelatex, or Overleaf (0 custom fonts required)
+%-------------------------
+
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\input{glyphtounicode}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+
+\urlstyle{same}
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+\pdfgentounicode=1
+
+\newcommand{\resumeItem}[1]{\item\small{#1 \vspace{-2pt}}}
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+\begin{document}
+
+%---------- HEADING ----------
+\begin{center}
+  \textbf{\Huge \scshape Daniel Park} \\ \vspace{2pt}
+  \small Senior Product Manager \& Applied Analytics Lead \\ \vspace{2pt}
+  \small New York, NY (Open to Remote) | daniel.park@example.com | linkedin.com/in/danielpark-pm
+\end{center}
+
+%----------- SUMMARY -----------
+\section{Summary}
+\small{Product Manager and former Data Scientist with 6+ years scaling B2B SaaS and consumer marketplace growth loops, activation funnels, and AI-assisted workflows. Delivered \$14.2M in incremental ARR through experimentation-led onboarding redesigns, pricing packaging, and self-serve enterprise conversion.}
+
+%----------- EXPERIENCE -----------
+\section{Experience}
+\resumeSubHeadingListStart
+\resumeSubheading
+  {Senior Product Manager, Growth \& Activation}{Apr 2023 -- Present}
+  {Veridian Workspace}{New York, NY}
+  \resumeItemListStart
+    \resumeItem{Owned end-to-end self-serve activation and PLG conversion funnel for 320K monthly sign-ups, lifting Day-7 team activation from 29\% to 46\% (+\$8.6M ARR).}
+    \resumeItem{Launched AI workflow templates and guided workspace setup in partnership with 10 engineers and 2 designers, raising free-to-paid conversion by 24\% across SMB and mid-market cohorts.}
+    \resumeItem{Designed and ran 42 statistically powered A/B experiments via Statsig and Amplitude, establishing guardrail metrics for retention, latency, and support ticket volume.}
+    \resumeItem{Repackaged usage-based enterprise add-on tiers after 45 customer discovery interviews and conjoint willingness-to-pay research, increasing net dollar retention from 112\% to 121\%.}
+  \resumeItemListEnd
+
+\resumeSubheading
+  {Product Manager, Data \& Search}{May 2021 -- Mar 2023}
+  {Harbor Marketplace}{Toronto, Canada}
+  \resumeItemListStart
+    \resumeItem{Rebuilt semantic search ranking and instant filter chips alongside ML engineering, increasing search-to-checkout conversion by 17\% (\$5.6M incremental GMV).}
+    \resumeItem{Defined unified event taxonomy across Web, iOS, and Android using Segment, dbt, and Snowflake, eliminating metric discrepancies across 6 executive dashboards.}
+  \resumeItemListEnd
+
+\resumeSubheading
+  {Senior Data Analyst}{Jul 2019 -- Apr 2021}
+  {Harbor Marketplace}{Toronto, Canada}
+  \resumeItemListStart
+    \resumeItem{Built churn propensity models in Python and SQL that powered automated lifecycle campaigns, cutting 90-day subscriber churn by 14\%.}
+    \resumeItem{Created self-serve Looker revenue cohorts adopted weekly by 55+ product, finance, and marketing stakeholders.}
+  \resumeItemListEnd
+\resumeSubHeadingListEnd
+
+%----------- EDUCATION -----------
+\section{Education}
+\resumeSubHeadingListStart
+\resumeSubheading
+  {University of Waterloo}{2015 -- 2019}
+  {B.Math in Statistics and Computing}{Waterloo, Canada}
+\resumeSubHeadingListEnd
+
+%----------- SKILLS -----------
+\section{Skills}
+\begin{itemize}[leftmargin=0.15in, label={}]
+  \small{\item{
+  \textbf{Product Strategy}{: Product Discovery, PRDs, Roadmapping, PLG Funnels, Pricing \& Packaging, Marketplace Liquidity, AI UX} \\
+  \textbf{Experimentation \& Analytics}{: A/B Testing, Causal Inference, Cohort Analysis, SQL, Python (pandas/scikit-learn), dbt, Snowflake} \\
+  \textbf{Tooling}{: Amplitude, Mixpanel, Looker, Statsig, Figma, Linear, Jira, Notion} \\
+  }}
+\end{itemize}
+
+%----------- SELECTED PRODUCT LAUNCHES -----------
+\section{Selected Product Launches}
+  \resumeItemListStart
+    \resumeItem{Guided AI Template Gallery: Adopted by 61\% of new workspaces within 48 hours of sign-up; featured in company annual keynote.}
+    \resumeItem{Self-Serve Enterprise Billing Portal: Automated seat true-ups and quote-to-cash, reducing sales-ops manual processing time by 70\%.}
+  \resumeItemListEnd
+
+\end{document}

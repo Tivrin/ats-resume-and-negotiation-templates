@@ -1,0 +1,129 @@
+%-------------------------
+% ATS-Verified Single-Column LaTeX Resume Template
+% Source: https://github.com/Tivrin/ats-resume-and-negotiation-templates
+% Compiles cleanly with pdflatex, xelatex, or Overleaf (0 custom fonts required)
+%-------------------------
+
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\input{glyphtounicode}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+
+\urlstyle{same}
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+\pdfgentounicode=1
+
+\newcommand{\resumeItem}[1]{\item\small{#1 \vspace{-2pt}}}
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+\begin{document}
+
+%---------- HEADING ----------
+\begin{center}
+  \textbf{\Huge \scshape Elena Rostova} \\ \vspace{2pt}
+  \small Engagement Manager, Strategy \& Commercial Transformation \\ \vspace{2pt}
+  \small Zurich, Switzerland (Open to Europe, UK \& UAE) | elena.rostova@example.com | linkedin.com/in/elenarostova
+\end{center}
+
+%----------- SUMMARY -----------
+\section{Summary}
+\small{Strategy Consultant and Engagement Manager with 6+ years advising Fortune 500 executives and private-equity sponsors on market entry, commercial pricing, supply-chain turnarounds, and post-merger integration across Europe, the Middle East, and North America. Identified and executed \$85M+ in verified EBITDA uplift.}
+
+%----------- EXPERIENCE -----------
+\section{Experience}
+\resumeSubHeadingListStart
+\resumeSubheading
+  {Engagement Manager}{Feb 2023 -- Present}
+  {Alder \& Sterling Strategy Partners}{Zurich, Switzerland}
+  \resumeItemListStart
+    \resumeItem{Led 5-consultant workstream for a \$3.2B European industrial manufacturer's commercial pricing transformation, capturing \$34M in realized Year-1 gross margin expansion.}
+    \resumeItem{Architected GCC market-entry strategy (UAE and Saudi Arabia) for a B2B SaaS platform, sizing \$420M TAM, mapping 38 enterprise anchor accounts, and securing Board approval for \$18M launch budget.}
+    \resumeItem{Managed PMO and synergy tracking office for a \$900M cross-border carve-out across 7 countries, delivering \$51M in verified procurement and SG\&A run-rate savings.}
+    \resumeItem{Mentored 12 associates on structured problem solving, executive storyline synthesis, and quantitative market modeling.}
+  \resumeItemListEnd
+
+\resumeSubheading
+  {Senior Associate Consultant}{Aug 2020 -- Jan 2023}
+  {Alder \& Sterling Strategy Partners}{Dubai, UAE \& London, UK}
+  \resumeItemListStart
+    \resumeItem{Delivered 11 commercial due diligence engagements for tier-1 private equity funds (\$150M--\$1.4B enterprise value) across healthcare, fintech, and industrial tech.}
+    \resumeItem{Built bottom-up customer cohort and channel profitability models in Excel and Alteryx, flagging \$22M in negative-margin distributor rebates for a pan-MENA consumer brand.}
+    \resumeItem{Co-authored C-suite operating-model redesign reducing regional decision cycle times by 40\%.}
+  \resumeItemListEnd
+
+\resumeSubheading
+  {Business Strategy Analyst}{Sep 2018 -- Jul 2020}
+  {Nordic Energy Ventures}{Amsterdam, Netherlands}
+  \resumeItemListStart
+    \resumeItem{Evaluated 25+ grid-storage and EV-charging partnership business cases, supporting \$40M in strategic capital allocation.}
+  \resumeItemListEnd
+\resumeSubHeadingListEnd
+
+%----------- EDUCATION -----------
+\section{Education}
+\resumeSubHeadingListStart
+\resumeSubheading
+  {INSEAD}{2022}
+  {Master of Business Administration (Dean's List)}{Fontainebleau \& Singapore}
+\resumeSubheading
+  {ETH Zurich}{2014 -- 2018}
+  {B.Sc. in Industrial Engineering \& Management}{Zurich, Switzerland}
+\resumeSubHeadingListEnd
+
+%----------- SKILLS -----------
+\section{Skills}
+\begin{itemize}[leftmargin=0.15in, label={}]
+  \small{\item{
+  \textbf{Consulting Capabilities}{: Corporate Strategy, Commercial Due Diligence, Pricing Transformation, Post-Merger Integration (PMI), Market Entry, Operating Model Redesign} \\
+  \textbf{Quantitative \& Tools}{: Financial \& Market Sizing Models, Excel, SQL, Tableau, Alteryx, PowerPoint, Think-Cell} \\
+  \textbf{Languages}{: English (Fluent), German (Fluent), French (Professional)} \\
+  }}
+\end{itemize}
+
+%----------- EXECUTIVE PUBLICATIONS & LEADERSHIP -----------
+\section{Executive Publications \& Leadership}
+  \resumeItemListStart
+    \resumeItem{Co-author, 'Commercial Pricing Discipline in High-Inflation Industrial Markets' (Firm Whitepaper, 2025).}
+    \resumeItem{Pro-bono Strategy Advisor to ClimateTech Accelerator Europe (coached 6 Series-A founders on enterprise GTM).}
+  \resumeItemListEnd
+
+\end{document}

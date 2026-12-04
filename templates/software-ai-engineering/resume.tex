@@ -1,0 +1,128 @@
+%-------------------------
+% ATS-Verified Single-Column LaTeX Resume Template
+% Source: https://github.com/Tivrin/ats-resume-and-negotiation-templates
+% Compiles cleanly with pdflatex, xelatex, or Overleaf (0 custom fonts required)
+%-------------------------
+
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\input{glyphtounicode}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+
+\urlstyle{same}
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+\pdfgentounicode=1
+
+\newcommand{\resumeItem}[1]{\item\small{#1 \vspace{-2pt}}}
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+\begin{document}
+
+%---------- HEADING ----------
+\begin{center}
+  \textbf{\Huge \scshape Alex Rivera} \\ \vspace{2pt}
+  \small Senior Software \& AI Systems Engineer \\ \vspace{2pt}
+  \small San Francisco, CA (Open to Remote) | alex.rivera@example.com | github.com/alexrivera | linkedin.com/in/alexrivera
+\end{center}
+
+%----------- SUMMARY -----------
+\section{Summary}
+\small{Senior Software and AI Systems Engineer with 6+ years architecting low-latency distributed services, production LLM inference pipelines, and developer platforms serving 12M+ monthly active users. Proven record cutting p99 latency by 48\%, slashing cloud inference spend by \$640K/year, and mentoring 8 engineers across globally distributed teams.}
+
+%----------- EXPERIENCE -----------
+\section{Experience}
+\resumeSubHeadingListStart
+\resumeSubheading
+  {Senior Software Engineer, AI Platform}{Jan 2024 -- Present}
+  {Northstar Cloud Systems}{San Francisco, CA (Hybrid)}
+  \resumeItemListStart
+    \resumeItem{Architected hybrid RAG and tool-calling inference gateway in TypeScript, Python, and Go handling 1,800 RPS at 140ms p95 latency with 99.98\% availability.}
+    \resumeItem{Implemented semantic response caching, speculative batching, and tiered model routing, reducing monthly LLM token expenditure by 43\% (\$640K annualized savings).}
+    \resumeItem{Built automated offline evaluation harness (1,400 golden test cases) wired into GitHub Actions, catching prompt regressions pre-merge and lifting task accuracy from 78\% to 94\%.}
+    \resumeItem{Led cross-functional migration from monolithic Postgres writes to event-driven Kafka + ClickHouse analytics, cutting dashboard query latency from 9.2s to 180ms.}
+  \resumeItemListEnd
+
+\resumeSubheading
+  {Software Engineer II, Core Infrastructure}{Jun 2021 -- Dec 2023}
+  {Meridian FinTech}{London, UK}
+  \resumeItemListStart
+    \resumeItem{Designed idempotent multi-currency ledger APIs processing \$1.4B+ annual payment volume across 24 countries with zero reconciliation drift.}
+    \resumeItem{Optimized Kubernetes autoscaling and gRPC connection pooling across 45 microservices, reducing AWS compute costs by 31\% while absorbing 3x peak load.}
+    \resumeItem{Authored OpenTelemetry tracing standards and SLO alerting runbooks, reducing mean time to recovery (MTTR) from 42 minutes to 9 minutes.}
+  \resumeItemListEnd
+
+\resumeSubheading
+  {Software Engineer}{Jul 2019 -- May 2021}
+  {Helios Data Labs}{Remote}
+  \resumeItemListStart
+    \resumeItem{Shipped real-time schema validation SDKs in Python and Node.js adopted by 180+ enterprise data pipelines.}
+    \resumeItem{Refactored React + Next.js telemetry explorer, cutting initial JS bundle size by 52\% and lifting Lighthouse performance score from 61 to 97.}
+  \resumeItemListEnd
+\resumeSubHeadingListEnd
+
+%----------- EDUCATION -----------
+\section{Education}
+\resumeSubHeadingListStart
+\resumeSubheading
+  {University of Washington}{2015 -- 2019}
+  {B.S. in Computer Science (Distinction)}{Seattle, WA}
+\resumeSubHeadingListEnd
+
+%----------- SKILLS -----------
+\section{Skills}
+\begin{itemize}[leftmargin=0.15in, label={}]
+  \small{\item{
+  \textbf{Languages}{: TypeScript, Python, Go, SQL, Rust, C++} \\
+  \textbf{AI \& ML Systems}{: PyTorch, vLLM, Model Context Protocol (MCP), RAG, Structured Outputs, Evals, Embeddings} \\
+  \textbf{Backend \& Cloud}{: Node.js, FastAPI, PostgreSQL, Redis, Kafka, ClickHouse, Docker, Kubernetes, AWS, GCP, Terraform} \\
+  \textbf{Observability \& CI}{: OpenTelemetry, Prometheus, Grafana, GitHub Actions, Playwright} \\
+  }}
+\end{itemize}
+
+%----------- SELECTED OPEN-SOURCE & PROJECTS -----------
+\section{Selected Open-Source \& Projects}
+  \resumeItemListStart
+    \resumeItem{Streaming JSON-RPC Eval Runner (OSS, 1.4K+ GitHub stars): Zero-dependency CLI benchmarking structured LLM outputs across latency, schema accuracy, and cost.}
+    \resumeItem{Distributed Rate Limiter in Go: Sliding-window Redis Lua implementation sustaining 120K ops/sec with sub-millisecond overhead.}
+  \resumeItemListEnd
+
+\end{document}

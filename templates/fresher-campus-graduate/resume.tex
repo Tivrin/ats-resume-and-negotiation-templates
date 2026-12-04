@@ -1,0 +1,117 @@
+%-------------------------
+% ATS-Verified Single-Column LaTeX Resume Template
+% Source: https://github.com/Tivrin/ats-resume-and-negotiation-templates
+% Compiles cleanly with pdflatex, xelatex, or Overleaf (0 custom fonts required)
+%-------------------------
+
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\input{glyphtounicode}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+
+\urlstyle{same}
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+\pdfgentounicode=1
+
+\newcommand{\resumeItem}[1]{\item\small{#1 \vspace{-2pt}}}
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+\begin{document}
+
+%---------- HEADING ----------
+\begin{center}
+  \textbf{\Huge \scshape Maya Lin} \\ \vspace{2pt}
+  \small Computer Science \& Economics Graduate (Class of 2026) — Software \& Data Engineering \\ \vspace{2pt}
+  \small Boston, MA (Open to Global \& Remote) | maya.lin@example.com | github.com/mayalin | linkedin.com/in/mayalin2026
+\end{center}
+
+%----------- SUMMARY -----------
+\section{Summary}
+\small{Computer Science and Economics graduate (3.87 GPA) with production internship experience shipping full-stack TypeScript APIs, SQL analytics pipelines, and automated test suites. Seeking New Graduate Software Engineer or Data Engineering roles where rapid execution and measurable product impact matter.}
+
+%----------- EXPERIENCE -----------
+\section{Experience}
+\resumeSubHeadingListStart
+\resumeSubheading
+  {Software Engineering Intern, Core Platform}{May 2025 -- Aug 2025}
+  {Clearpath Health Technologies}{Boston, MA}
+  \resumeItemListStart
+    \resumeItem{Shipped patient-intake REST and GraphQL endpoints in TypeScript, Node.js, and PostgreSQL serving 45K+ weekly clinic submissions with 99.95\% success rate.}
+    \resumeItem{Eliminated N+1 database queries and added composite indexes on appointment search, reducing median API latency from 620ms to 88ms.}
+    \resumeItem{Wrote 64 unit and Playwright end-to-end integration tests, boosting checkout module coverage from 51\% to 91\% and catching 3 critical edge-case bugs pre-release.}
+  \resumeItemListEnd
+
+\resumeSubheading
+  {Undergraduate Research Assistant, Applied Machine Learning Lab}{Sep 2024 -- Apr 2025}
+  {Northeastern University}{Boston, MA}
+  \resumeItemListStart
+    \resumeItem{Built reproducible Python ETL pipeline cleaning 2.1M public labor-market postings into structured Parquet datasets for wage-transparency research.}
+    \resumeItem{Fine-tuned transformer skill-extraction classifier achieving 0.89 macro-F1 (+11 points over baseline regex tagger).}
+  \resumeItemListEnd
+\resumeSubHeadingListEnd
+
+%----------- EDUCATION -----------
+\section{Education}
+\resumeSubHeadingListStart
+\resumeSubheading
+  {Northeastern University}{Sep 2022 -- May 2026}
+  {B.S. in Computer Science \& Economics (GPA: 3.87/4.00, Dean's List)}{Boston, MA}
+\resumeSubHeadingListEnd
+
+%----------- SKILLS -----------
+\section{Skills}
+\begin{itemize}[leftmargin=0.15in, label={}]
+  \small{\item{
+  \textbf{Languages}{: Python, TypeScript, JavaScript, Java, SQL, C++} \\
+  \textbf{Frameworks \& Data}{: React, Next.js, Node.js, FastAPI, PostgreSQL, Redis, pandas, scikit-learn, PyTorch} \\
+  \textbf{Tools \& Cloud}{: Git, Docker, Linux, GitHub Actions, AWS (EC2/S3/Lambda), Playwright, Jest} \\
+  }}
+\end{itemize}
+
+%----------- SELECTED ENGINEERING PROJECTS -----------
+\section{Selected Engineering Projects}
+  \resumeItemListStart
+    \resumeItem{OpenPulse Status Monitor (TypeScript, Next.js, Redis): Self-hosted uptime \& latency monitor tracking 500+ endpoints with Slack/Discord webhook alerts and 100\% CI pass rate.}
+    \resumeItem{TransitFlow Delay Predictor (Python, XGBoost, FastAPI): Real-time commuter delay forecaster trained on 4M GTFS-RT records, reducing arrival-time MAE by 29\% vs schedule baseline.}
+  \resumeItemListEnd
+
+\end{document}
