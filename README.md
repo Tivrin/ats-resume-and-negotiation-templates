@@ -31,7 +31,7 @@ Every template here is built around one standard: **parse cleanly through Workda
 - **Single-column, selectable text, `\pdfgentounicode=1`** in every LaTeX file (compiles on Overleaf, `pdflatex`, or `xelatex` with zero custom font dependencies).
 - **3 formats per career track** (`.md`, `.tex`, `.txt`) so you can version-control your resume in Git, compile print-perfect PDFs, or paste directly into plain-text forms.
 - **Battle-tested career playbooks** covering total-comp negotiation, cold hiring-manager outreach, LinkedIn notes, and STAR+Metrics interviews.
-- Maintained by [**Tivrin**](https://tivrin.com/go/github) (**600,000+ open opportunities across 33,000+ employers** worldwide, with 1-click autofill across every company's careers site).
+- Maintained by [**Tivrin**](https://tivrin.com) (**465,000+ open roles across 34,000+ employers in 21+ global markets**, with 1-click autofill across every company's careers site).
 
 ---
 
@@ -79,7 +79,8 @@ pdflatex templates/software-ai-engineering/resume.tex
 | **AI JD Keyword Match** | Paste any job description + resume to surface missing must-have skills and tailoring tips. | [tivrin.com/tools/jd-match](https://tivrin.com/tools/jd-match) |
 | **Offer Comparison Calculator** | Compare total comp, equity vesting, bonus, and net take-home across competing offers. | [tivrin.com/tools/offer-compare](https://tivrin.com/tools/offer-compare) |
 | **Salary Benchmarks & Calculator** | Check live employer-stated compensation ranges by role, city, and experience level. | [tivrin.com/tools/salary-calculator](https://tivrin.com/tools/salary-calculator) |
-| **1-Click Portal Autofill Extension** | Fill Workday, Greenhouse, Lever, Ashby, and every company's careers site in 1 click. | [AI Job Copilot by Tivrin](https://chromewebstore.google.com/detail/ai-job-copilot-by-tivrin/lgbahmiopiikenffpkiddgokmfojeljo) |
+| **1-Click Portal Autofill Extension** | Fill Workday, Greenhouse, Lever, Ashby, and every company's careers site in 1 click. | [tivrin.com/extension](https://tivrin.com/extension) ([Chrome Web Store](https://chromewebstore.google.com/detail/ai-job-copilot-by-tivrin/lgbahmiopiikenffpkiddgokmfojeljo)) |
+| **Public Zero-Auth MCP & 2026 Hiring Pulse** | Query live verified jobs in Claude/Cursor/ChatGPT or read live 2026 compensation benchmarks. | [tivrin.com/mcp/public](https://tivrin.com/mcp/public) · [2026 Hiring Pulse](https://tivrin.com/reports/hiring-pulse-2026) |
 
 ---
 
@@ -100,6 +101,6 @@ Released under the [MIT License](LICENSE).
 
 <div align="center">
 
-Built by [**Tivrin**](https://tivrin.com/go/github) · [Browse 600,000+ Open Roles](https://tivrin.com/jobs) · [Chrome Extension](https://chromewebstore.google.com/detail/ai-job-copilot-by-tivrin/lgbahmiopiikenffpkiddgokmfojeljo) · [iOS](https://apps.apple.com/in/app/id6831881624) · [Android](https://play.google.com/store/apps/details?id=com.highlisted.app)
+Built by [**Tivrin**](https://tivrin.com) · [Browse 465,000+ Open Roles](https://tivrin.com/jobs) · [Browser Extension](https://tivrin.com/extension) · [Download Apps](https://tivrin.com/download) · [2026 Hiring Pulse](https://tivrin.com/reports/hiring-pulse-2026) · [iOS](https://apps.apple.com/in/app/id6831881624) · [Android](https://play.google.com/store/apps/details?id=com.highlisted.app)
 
 </div>
