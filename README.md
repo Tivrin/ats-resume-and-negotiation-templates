@@ -31,7 +31,7 @@ Every template here is built around one standard: **parse cleanly through Workda
 - **Single-column, selectable text, `\pdfgentounicode=1`** in every LaTeX file (compiles on Overleaf, `pdflatex`, or `xelatex` with zero custom font dependencies).
 - **3 formats per career track** (`.md`, `.tex`, `.txt`) so you can version-control your resume in Git, compile print-perfect PDFs, or paste directly into plain-text forms.
 - **Battle-tested career playbooks** covering total-comp negotiation, cold hiring-manager outreach, LinkedIn notes, and STAR+Metrics interviews.
-- Maintained by [**Tivrin**](https://tivrin.com) (**465,000+ open roles across 34,000+ employers in 21+ global markets**, with 1-click autofill across every company's careers site).
+- Maintained by [**Tivrin**](https://tivrin.com) (**500,000+ verified direct-employer roles across 34,000+ employers in 28 global markets**, with 1-click autofill across every company's careers site).
 
 ---
 
@@ -93,6 +93,13 @@ pdflatex templates/software-ai-engineering/resume.tex
 
 ---
 
+
+## Tivrin Live Tools & Feeds (`500,000+` Verified Roles · `28` Markets)
+
+- **100%-Remote Global Jobs XML Feed (`10,700+` roles):** [`https://tivrin.com/feeds/generic-remote.xml`](https://tivrin.com/feeds/generic-remote.xml)
+- **Global Visa Sponsor & Eligibility Checker:** [tivrin.com/tools/visa-checker](https://tivrin.com/tools/visa-checker)
+- **MCP Server (`tivrin-mcp-server 1.3.1`, 9 Tools):** [Connector Docs](https://tivrin.com/connector) (`npx -y github:Tivrin/tivrin-mcp-server` or `https://tivrin.com/mcp/public`)
+
 ## Contributing & License
 
 Pull requests for additional domain tracks (Healthcare, Legal, Sales/GTM, Cybersecurity, Academic CV) or localized negotiation benchmarks are welcome — see [CONTRIBUTING.md](CONTRIBUTING.md). Run `node scripts/validate_templates.mjs` before opening a PR.
@@ -101,6 +108,6 @@ Released under the [MIT License](LICENSE).
 
 <div align="center">
 
-Built by [**Tivrin**](https://tivrin.com) · [Browse 465,000+ Open Roles](https://tivrin.com/jobs) · [Browser Extension](https://tivrin.com/extension) · [Download Apps](https://tivrin.com/download) · [2026 Hiring Pulse](https://tivrin.com/reports/hiring-pulse-2026) · [iOS](https://apps.apple.com/in/app/id6831881624) · [Android](https://play.google.com/store/apps/details?id=com.highlisted.app)
+Built by [**Tivrin**](https://tivrin.com) · [Browse 500,000+ Verified Roles](https://tivrin.com/jobs) · [Browser Extension](https://tivrin.com/extension) · [Download Apps](https://tivrin.com/download) · [2026 Hiring Pulse](https://tivrin.com/reports/hiring-pulse-2026) · [iOS](https://apps.apple.com/in/app/id6831881624) · [Android](https://play.google.com/store/apps/details?id=com.highlisted.app)
 
 </div>
