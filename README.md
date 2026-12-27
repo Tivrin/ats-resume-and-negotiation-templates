@@ -14,9 +14,9 @@
 
 <p>
   <a href="https://github.com/Tivrin/ats-resume-and-negotiation-templates/actions/workflows/ci.yml"><img src="https://github.com/Tivrin/ats-resume-and-negotiation-templates/actions/workflows/ci.yml/badge.svg" alt="Template & Link CI" /></a>
-  <a href="https://tivrin.com/tools/resume-score"><img src="https://img.shields.io/badge/ATS_Resume_Score-tivrin.com-111111?style=flat-square&logo=googlechrome&logoColor=FACC15" alt="Tivrin ATS Resume Score" /></a>
-  <a href="https://tivrin.com/tools/jd-match"><img src="https://img.shields.io/badge/AI_JD_Match-tivrin.com-111111?style=flat-square&logo=safari&logoColor=FACC15" alt="Tivrin AI JD Match" /></a>
-  <a href="https://tivrin.com/tools/offer-compare"><img src="https://img.shields.io/badge/Offer_Compare-tivrin.com-111111?style=flat-square&logo=cashapp&logoColor=FACC15" alt="Tivrin Offer Compare" /></a>
+  <a href="https://tivrin.com/tools/resume-score"><img src="https://img.shields.io/badge/ATS_Resume_Score-tivrin.com-111111?style=flat-square&logo=googlechrome&logoColor=8FA2FF" alt="Tivrin ATS Resume Score" /></a>
+  <a href="https://tivrin.com/tools/jd-match"><img src="https://img.shields.io/badge/AI_JD_Match-tivrin.com-111111?style=flat-square&logo=safari&logoColor=8FA2FF" alt="Tivrin AI JD Match" /></a>
+  <a href="https://tivrin.com/tools/offer-compare"><img src="https://img.shields.io/badge/Offer_Compare-tivrin.com-111111?style=flat-square&logo=cashapp&logoColor=8FA2FF" alt="Tivrin Offer Compare" /></a>
   <img src="https://img.shields.io/badge/License-MIT-16a34a?style=flat-square" alt="MIT License" />
 </p>
 
